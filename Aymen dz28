@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔐 مولّد كلمات المرور"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/red_dark"
+            android:gravity="center"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="10,000 كلمة مرور × 15 حرفًا"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="@color/text_primary"
+            android:paddingBottom="18dp"/>
+
+        <Button
+            android:id="@+id/generateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ توليد 10,000 كلمة مرور"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/red_light"/>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="جاهز للتوليد"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/copyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 نسخ الكل"
+            android:enabled="false"/>
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💾 حفظ TXT"
+            android:enabled="false"/>
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ستظهر كلمات المرور هنا..."
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:textIsSelectable="true"
+            android:paddingTop="12dp"
+            android:textDirection="ltr"/>
+    </LinearLayout>
+</ScrollView>
+
